@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 760" role="img" aria-labelledby="title desc">
+<title id="title">Little discoveries, great beginnings</title><desc id="desc">Original abstract illustration of colorful building blocks, an arch, sun, flowers and books. It does not depict the actual childcare center.</desc>
+<defs><linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334da0"/><stop offset="1" stop-color="#213670"/></linearGradient><linearGradient id="orange" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fca581"/><stop offset="1" stop-color="#ef745a"/></linearGradient><filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="3" dy="17" stdDeviation="15" flood-color="#091f42" flood-opacity=".18"/></filter></defs>
+<rect width="700" height="760" fill="url(#back)"/>
+<path d="M-5 72C104-22 264 89 359 27c123-78 240-2 356-40v170H0Z" fill="#405bb3" opacity=".4"/>
+<path d="M0 670Q120 620 245 674T488 679Q620 646 700 693v67H0" fill="#5978c6"/>
+<g fill="none" stroke="#c8d2ff" stroke-width="3" opacity=".65"><path d="M103 83h32m-16-16v32"/><path d="M595 164h32m-16-16v32"/><path d="M79 320h20m-10-10v20"/><path d="M605 530h20m-10-10v20"/></g>
+<g filter="url(#shadow)"><circle cx="480" cy="225" r="116" fill="#ffcb68"/><circle cx="480" cy="225" r="87" fill="#ffe1a8"/><circle cx="480" cy="225" r="55" fill="#ffcb68"/></g>
+<g filter="url(#shadow)"><rect x="122" y="410" width="138" height="220" rx="16" fill="#94d9c0"/><rect x="123" y="412" width="138" height="45" rx="15" fill="#c0eadb"/><path d="M137 555h112" stroke="#3f7f76" stroke-width="11" opacity=".24"/></g>
+<g filter="url(#shadow)"><path d="M233 417V307a93 93 0 0 1 186 0v110Z" fill="#fc9d74"/><path d="M275 417V310a52 52 0 0 1 104 0v107Z" fill="#263c79"/><rect x="220" y="417" width="211" height="33" rx="13" fill="#e8775e"/></g>
+<g filter="url(#shadow)"><rect x="403" y="452" width="128" height="185" rx="16" fill="#f6c355"/><path d="M420 476h95" stroke="#ffdf89" stroke-width="13"/><path d="M462 532l35 33-35 34-35-34Z" fill="#e48e4c"/></g>
+<g filter="url(#shadow)"><path d="M156 404h94l-47-80Z" fill="#faf1e0"/><path d="M209 329v75" stroke="#d7c8b0" stroke-width="3"/></g>
+<g filter="url(#shadow)"><rect x="268" y="510" width="134" height="129" rx="14" fill="#f7ecdd"/><path d="M287 538h100M287 560h70M287 582h88" stroke="#c9c9cd" stroke-width="6" stroke-linecap="round"/><circle cx="364" cy="610" r="13" fill="#ed8269"/></g>
+<g><path d="M92 620q-45-76 16-133M96 624q57-85 15-143" stroke="#a7d6ab" stroke-width="8" fill="none" stroke-linecap="round"/><ellipse cx="101" cy="538" rx="22" ry="9" transform="rotate(36 101 538)" fill="#b7df89"/><ellipse cx="107" cy="574" rx="21" ry="9" transform="rotate(-34 107 574)" fill="#b7df89"/><circle cx="105" cy="481" r="13" fill="#ffc76b"/><g fill="#fff8e6"><ellipse cx="105" cy="459" rx="9" ry="18"/><ellipse cx="126" cy="479" rx="9" ry="18" transform="rotate(70 126 479)"/><ellipse cx="91" cy="486" rx="9" ry="18" transform="rotate(-70 91 486)"/></g></g>
+<g transform="translate(554 455)"><path d="M0 159q56-79 18-134" stroke="#9bccb5" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="17" cy="87" rx="26" ry="12" fill="#b5dba1" transform="rotate(38 17 87)"/><ellipse cx="16" cy="120" rx="26" ry="12" fill="#b5dba1" transform="rotate(-40 16 120)"/><circle cx="17" cy="18" r="23" fill="#fa8c76"/><circle cx="17" cy="18" r="9" fill="#ffd483"/></g>
+<text x="108" y="95" font-family="Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="4" fill="#e5edff">EVERY LITTLE STEP COUNTS</text>
+<g transform="translate(423 90)" fill="#e5edff"><circle cx="0" cy="0" r="4"/><circle cx="15" cy="-9" r="3"/><circle cx="15" cy="9" r="3"/></g>
+<path d="M83 689h510" stroke="#e4efff" stroke-width="3" stroke-dasharray="5 14" opacity=".5"/>
+</svg>
